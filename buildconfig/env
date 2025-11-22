@@ -1,0 +1,11 @@
+DB_URL=jdbc:mysql://172.22.208.1:3306/skill_set_portal
+DB_USERNAME=skillportal
+DB_PASSWORD=skillportal
+S3_URL=someurl
+S3_BUCKET=skillportal
+S3_REGIONS=region
+MAIL_HOST=somemailhost
+MAIL_PORT=587
+MAIL_USERNAME=skill.portal.inadev@gmail.com
+MAIL_PWD=somepassword
+MAIL_HOST=someemailhost

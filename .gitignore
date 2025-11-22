@@ -1,0 +1,10 @@
+# IntelliJ project files
+.idea/
+
+# Java build folders
+core-service/target/
+offer-letter-service/target/
+
+
+# Offer letter templates
+offer-letter-service/src/main/resources/templates/
